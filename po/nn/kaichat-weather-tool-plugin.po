@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-25 00:49+0000\n"
+"POT-Creation-Date: 2026-12-04 18:24+0000\n"
 "PO-Revision-Date: 2026-11-10 18:17+0100\n"
 "Last-Translator: Karl Ove Hufthammer <karl@huftis.org>\n"
 "Language-Team: Norwegian Nynorsk <l10n-no@nuug.no>\n"
@@ -49,32 +49,32 @@ msgstr "Set opp programtillegg for vêrmelding"
 msgid "Get Current Weather."
 msgstr "Hent vêrmelding."
 
-#: weathertoolpluginjob.cpp:53
+#: weathertoolpluginjob.cpp:49
 #, kde-format
 msgid "No city found."
 msgstr "Fann ingen stad."
 
-#: weathertoolpluginjob.cpp:103
+#: weathertoolpluginjob.cpp:99
 #, kde-format
 msgid "The weather is %1"
 msgstr "Vêret er %1"
 
-#: weathertoolpluginjob.cpp:106
+#: weathertoolpluginjob.cpp:102
 #, kde-format
 msgid "The temperature will be between %1°C and %2°C."
 msgstr "Temperaturen vil vera mellom %1 °C og %2 °C."
 
-#: weathertoolpluginjob.cpp:109
+#: weathertoolpluginjob.cpp:105
 #, kde-format
 msgid "The humidity is %1"
 msgstr "Luftfukta er %1"
 
-#: weathertoolpluginjob.cpp:112
+#: weathertoolpluginjob.cpp:108
 #, kde-format
 msgid "The pressure is %1"
 msgstr "Lufttrykket er %1"
 
-#: weathertoolpluginjob.cpp:115
+#: weathertoolpluginjob.cpp:111
 #, kde-format
 msgid "The uv index is %1"
 msgstr "UV-indeksen er %1"

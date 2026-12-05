@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-wikipedia-tool-plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-25 00:49+0000\n"
+"POT-Creation-Date: 2026-12-04 18:24+0000\n"
 "PO-Revision-Date: 2026-10-10 13:21+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -42,7 +42,7 @@ msgstr "Настройка модуля инструмента «Википед�
 msgid "Get Wikipedia Page."
 msgstr "Получение страницы Википедии."
 
-#: wikipediatoolpluginjob.cpp:52
+#: wikipediatoolpluginjob.cpp:48
 #, kde-format
 msgid "No title found"
 msgstr "Название не найдено"
