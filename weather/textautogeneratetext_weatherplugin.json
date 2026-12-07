@@ -25,6 +25,7 @@
         "Description[tr]": "Bu araç, hava durumunu almayı olanaklı kılar.",
         "Description[ug]": "بۇ قورال ھاۋارايى ئۇچۇرىغا ئېرىشىشكە يول قويىدۇ.",
         "Description[uk]": "За допомогою цього інструменту можна отримати дані щодо погоди.",
+        "Description[uz]": "Uşbu vosita plagini ob-havo maʼlumotlarini oliş imkonini beradi.",
         "Description[zh_CN]": "此工具插件可获取天气状况。",
         "Description[zh_TW]": "這個外掛程式讓您取得天氣。",
         "EnabledByDefault": true,
@@ -52,6 +53,7 @@
         "Name[sl]": "Vtičnik orodja za vreme",
         "Name[tr]": "Hava Durumu Aracı Eklentisi",
         "Name[uk]": "Інструмент «Додаток погоди»",
+        "Name[uz]": "Ob-havo vositasi plagini",
         "Name[zh_CN]": "工具天气插件",
         "Name[zh_TW]": "天氣工具外掛程式",
         "Version": "1.0"
