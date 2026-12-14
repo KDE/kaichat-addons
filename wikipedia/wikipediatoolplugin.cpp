@@ -53,5 +53,12 @@ int WikipediaToolPlugin::order() const
     return 30;
 }
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 61)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk WikipediaToolPlugin::risk() const
+{
+    return TextToolRisk::ReadOnly;
+}
+#endif
+
 #include "moc_wikipediatoolplugin.cpp"
 #include "wikipediatoolplugin.moc"
