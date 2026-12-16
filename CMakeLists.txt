@@ -107,6 +107,7 @@ find_package(
         I18n
         Config
         KIO
+        Service
 )
 find_package(KF6TextAutoGenerateText ${KTEXTADDONS_WITH_TEXTAUTOGENERATETEXT_VERSION} CONFIG)
 set_package_properties(
@@ -164,6 +165,12 @@ endif()
 
 add_subdirectory(wikipedia)
 add_subdirectory(websearch)
+# Without the risk API (2.3.61) the tool would run without any user confirmation, and without
+# confirmationDetails() (2.3.62) the confirmation would show the raw url instead of the one that will be opened.
+# On Windows and macOS KIO gives the url to QDesktopServices, which runs programs and skips every check of the plugin.
+if(UNIX AND NOT APPLE AND KF6TextAutoGenerateText_VERSION VERSION_GREATER_EQUAL "2.3.62")
+    add_subdirectory(openurl)
+endif()
 
 file(
     GLOB_RECURSE ALL_SOURCE_FILES
@@ -173,6 +180,8 @@ file(
     websearch/*.h
     weather/*.cpp
     weather/*.h
+    openurl/*.cpp
+    openurl/*.h
 )
 ecm_check_outbound_license(LICENSES GPL-2.0-only  FILES ${ALL_SOURCE_FILES})
 if(GIT_SOURCE_TARBALL)

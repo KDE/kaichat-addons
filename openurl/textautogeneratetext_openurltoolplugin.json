@@ -1,0 +1,8 @@
+{
+    "KPlugin": {
+        "Description": "This tool plugin opens a URL or a file with the default application.",
+        "EnabledByDefault": false,
+        "Name": "Tool Open URL Plugin",
+        "Version": "1.0"
+    }
+}

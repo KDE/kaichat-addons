@@ -1,0 +1,26 @@
+/*
+  SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+
+  SPDX-License-Identifier: GPL-2.0-or-later
+*/
+
+#pragma once
+#include <QVariant>
+#include <TextAutoGenerateText/TextAutoGenerateTextToolPlugin>
+class OpenUrlToolPlugin : public TextAutoGenerateText::TextAutoGenerateTextToolPlugin
+{
+    Q_OBJECT
+public:
+    explicit OpenUrlToolPlugin(QObject *parent = nullptr, const QVariantList & = {});
+    ~OpenUrlToolPlugin() override;
+
+    [[nodiscard]] QString displayName() const override;
+    [[nodiscard]] QString description() const override;
+
+    void showConfigureDialog(QWidget *parent) override;
+
+    [[nodiscard]] TextAutoGenerateText::TextAutoGenerateTextToolPluginJob *callTool() override;
+    [[nodiscard]] int order() const override;
+    [[nodiscard]] TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk risk() const override;
+    [[nodiscard]] QString confirmationDetails(const QList<TextAutoGenerateText::TextAutoGenerateReply::ToolCallArgument> &arguments) const override;
+};
