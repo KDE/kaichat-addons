@@ -10,6 +10,7 @@
 #include "openurltoolutils.h"
 #include <KLocalizedString>
 #include <KPluginFactory>
+using namespace Qt::Literals::StringLiterals;
 K_PLUGIN_CLASS_WITH_JSON(OpenUrlToolPlugin, "textautogeneratetext_openurltoolplugin.json")
 
 OpenUrlToolPlugin::OpenUrlToolPlugin(QObject *parent, const QVariantList &)
@@ -66,6 +67,11 @@ QString OpenUrlToolPlugin::confirmationDetails(const QList<TextAutoGenerateText:
         }
     }
     return TextAutoGenerateTextToolPlugin::confirmationDetails(arguments);
+}
+
+QString OpenUrlToolPlugin::iconName() const
+{
+    return u"open-link"_s;
 }
 
 #include "moc_openurltoolplugin.cpp"

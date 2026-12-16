@@ -23,4 +23,5 @@ public:
     [[nodiscard]] int order() const override;
     [[nodiscard]] TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk risk() const override;
     [[nodiscard]] QString confirmationDetails(const QList<TextAutoGenerateText::TextAutoGenerateReply::ToolCallArgument> &arguments) const override;
+    [[nodiscard]] QString iconName() const override;
 };
