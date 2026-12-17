@@ -5,6 +5,8 @@
 */
 
 #pragma once
+#include "textautogeneratetext_version.h"
+
 #include <QVariant>
 #include <TextAutoGenerateText/TextAutoGenerateTextToolPlugin>
 class OpenUrlToolPlugin : public TextAutoGenerateText::TextAutoGenerateTextToolPlugin
@@ -24,4 +26,7 @@ public:
     [[nodiscard]] TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk risk() const override;
     [[nodiscard]] QString confirmationDetails(const QList<TextAutoGenerateText::TextAutoGenerateReply::ToolCallArgument> &arguments) const override;
     [[nodiscard]] QString iconName() const override;
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+    [[nodiscard]] TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory toolCategory() const override;
+#endif
 };

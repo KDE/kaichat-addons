@@ -74,5 +74,12 @@ QString OpenUrlToolPlugin::iconName() const
     return u"open-link"_s;
 }
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory OpenUrlToolPlugin::toolCategory() const
+{
+    return TextToolCategory::Web;
+}
+#endif
+
 #include "moc_openurltoolplugin.cpp"
 #include "openurltoolplugin.moc"

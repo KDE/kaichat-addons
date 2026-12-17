@@ -60,5 +60,12 @@ TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk WikipediaTool
 }
 #endif
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory WikipediaToolPlugin::toolCategory() const
+{
+    return TextToolCategory::Web;
+}
+#endif
+
 #include "moc_wikipediatoolplugin.cpp"
 #include "wikipediatoolplugin.moc"
