@@ -19,7 +19,9 @@ FileInfoToolPlugin::FileInfoToolPlugin(QObject *parent, const QVariantList &)
     mToolNameId = FileInfoToolUtils::nameToolId();
     {
         TextAutoGenerateText::TextAutoGenerateTextToolPluginProperty prop;
-        prop.setDescription(kli18n("The absolute path ('~' is allowed) of the local file or folder to describe."));
+        prop.setDescription(
+            kli18n("The absolute path ('~' is allowed) of the local file or folder to describe. If only its name is known, find its path "
+                   "first with search_file_tool."));
         prop.setName(FileInfoToolUtils::propertyPath());
         mProperties.append(prop);
     }
