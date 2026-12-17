@@ -1,0 +1,8 @@
+{
+    "KPlugin": {
+        "Description": "This tool plugin gives information about a local file or folder (size, type, permissions, dates).",
+        "EnabledByDefault": false,
+        "Name": "Tool File Info Plugin",
+        "Version": "1.0"
+    }
+}

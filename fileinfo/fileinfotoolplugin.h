@@ -1,0 +1,30 @@
+/*
+  SPDX-FileCopyrightText: 2026 Laurent Montel <montel@kde.org>
+
+  SPDX-License-Identifier: GPL-2.0-or-later
+*/
+
+#pragma once
+#include "textautogeneratetext_version.h"
+
+#include <QVariant>
+#include <TextAutoGenerateText/TextAutoGenerateTextToolPlugin>
+class FileInfoToolPlugin : public TextAutoGenerateText::TextAutoGenerateTextToolPlugin
+{
+    Q_OBJECT
+public:
+    explicit FileInfoToolPlugin(QObject *parent = nullptr, const QVariantList & = {});
+    ~FileInfoToolPlugin() override;
+
+    [[nodiscard]] QString displayName() const override;
+    [[nodiscard]] QString description() const override;
+
+    void showConfigureDialog(QWidget *parent) override;
+
+    [[nodiscard]] TextAutoGenerateText::TextAutoGenerateTextToolPluginJob *callTool() override;
+    [[nodiscard]] int order() const override;
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 61)
+    [[nodiscard]] TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk risk() const override;
+#endif
+    [[nodiscard]] QString iconName() const override;
+};

@@ -171,6 +171,7 @@ add_subdirectory(websearch)
 if(UNIX AND NOT APPLE AND KF6TextAutoGenerateText_VERSION VERSION_GREATER_EQUAL "2.3.62")
     add_subdirectory(openurl)
 endif()
+add_subdirectory(fileinfo)
 
 file(
     GLOB_RECURSE ALL_SOURCE_FILES
@@ -182,6 +183,8 @@ file(
     weather/*.h
     openurl/*.cpp
     openurl/*.h
+    fileinfo/*.cpp
+    fileinfo/*.h
 )
 ecm_check_outbound_license(LICENSES GPL-2.0-only  FILES ${ALL_SOURCE_FILES})
 if(GIT_SOURCE_TARBALL)
