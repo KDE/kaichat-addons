@@ -68,5 +68,12 @@ QString FileInfoToolPlugin::iconName() const
     return u"document-properties"_s;
 }
 
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 63)
+TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolCategory FileInfoToolPlugin::toolCategory() const
+{
+    return TextToolCategory::File;
+}
+#endif
+
 #include "fileinfotoolplugin.moc"
 #include "moc_fileinfotoolplugin.cpp"
