@@ -1,8 +1,28 @@
 {
     "KPlugin": {
         "Description": "This tool plugin opens a URL or a file with the default application.",
+        "Description[ca]": "Aquest connector d'eina obre un URL o un fitxer amb l'aplicació predeterminada.",
+        "Description[es]": "Este complemento de herramienta abre una URL o un archivo con la aplicación predeterminada.",
+        "Description[ka]": "ეს ხელსაწყო გახსნის URL-ის ან ფაილს ნაგულისხმევი აპლიკაციით.",
+        "Description[nl]": "Deze hulpmiddelplug-in opent een URL of een bestand met de standaard toepassing.",
+        "Description[pt_BR]": "Este plugin de ferramenta abre uma URL ou um arquivo com o aplicativo padrão.",
+        "Description[ru]": "Этот инструмент позволяет открыть URL или файл в приложении по умолчанию.",
+        "Description[sl]": "Ta vtičnik odpre spletni naslov ali datoteko s privzeto aplikacijo.",
+        "Description[tr]": "Bu araç eklentisi, varsayılan uygulama ile bir URL veya dosya açar.",
+        "Description[uk]": "Цей інструмент-додаток відкриває адресу або файл за допомогою типової програми.",
+        "Description[zh_CN]": "此工具插件可用默认应用程序打开 URL 或文件。",
         "EnabledByDefault": false,
         "Name": "Tool Open URL Plugin",
+        "Name[ca]": "Connector d'eina d'obrir un URL",
+        "Name[es]": "Complemento de la herramienta de abrir URL",
+        "Name[ka]": "ხელსაწყო URL-ის გახსნის დამატება",
+        "Name[nl]": "Hulpmiddelplug-in voor URL openen",
+        "Name[pt_BR]": "Plugin da ferramenta para abrir URL",
+        "Name[ru]": "Модуль инструмента «Открытие URL»",
+        "Name[sl]": "Vtičnik za odpiranje URL-jev",
+        "Name[tr]": "URL Aç Aracı Eklentisi",
+        "Name[uk]": "Інструмент «Додаток відкриття адрес»",
+        "Name[zh_CN]": "工具打开网址插件",
         "Version": "1.0"
     }
 }
