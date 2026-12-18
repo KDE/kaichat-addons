@@ -1,0 +1,109 @@
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kaichat-addons package.
+#
+# SPDX-FileCopyrightText: 2026 Marcus Gama <marcus.gama@kde.org>
+msgid ""
+msgstr ""
+"Project-Id-Version: kaichat-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-16 20:08+0000\n"
+"PO-Revision-Date: 2026-12-17 07:14-0300\n"
+"Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
+"Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Lokalize 26.12.0\n"
+
+#: openurltoolplugin.cpp:22
+msgid ""
+"An http or https URL, or an absolute local file path ('~' is allowed), to "
+"open."
+msgstr ""
+"Uma URL http ou https, ou um caminho de arquivo local absoluto (o uso de '~' "
+"é permitido), a ser aberto."
+
+#: openurltoolplugin.cpp:33
+#, kde-format
+msgid "Open URL or File"
+msgstr "Abrir URL ou arquivo"
+
+#: openurltoolplugin.cpp:38
+#, kde-format
+msgid "Use this tool to open a URL or a file with the default application."
+msgstr ""
+"Use esta ferramenta para abrir uma URL ou um arquivo com o aplicativo padrão."
+
+#: openurltoolplugindialog.cpp:16
+#, kde-format
+msgid "Configure Open URL Tool Plugin"
+msgstr "Configurar o plugin da ferramenta para abrir URL"
+
+#: openurltoolpluginjob.cpp:28
+#, kde-format
+msgid "No URL was given."
+msgstr "Nenhuma URL fornecida."
+
+#: openurltoolpluginjob.cpp:34
+#, kde-format
+msgid "URLs cannot be opened from a sandboxed application."
+msgstr ""
+"URLs não podem ser abertas a partir de um aplicativo em ambiente isolado "
+"(sandbox)."
+
+#: openurltoolpluginjob.cpp:38
+#, kde-format
+msgid "Opening URL…"
+msgstr "Abrindo URL…"
+
+#: openurltoolpluginjob.cpp:53
+#, kde-format
+msgid ""
+"\"%1\" cannot be opened: only http or https URLs, when a web browser is "
+"installed, and absolute paths to existing local files other than programs, "
+"scripts and desktop files are accepted."
+msgstr ""
+"Não é possível abrir \"%1\": são aceitas apenas URLs http ou https (desde "
+"que um navegador web esteja instalado) e caminhos absolutos para arquivos "
+"locais existentes — exceto programas, scripts e arquivos da área de trabalho."
+
+#: openurltoolpluginjob.cpp:67
+#, kde-format
+msgid "Impossible to open \"%1\": %2"
+msgstr "Impossível abrir \"%1\": %2"
+
+#: openurltoolpluginjob.cpp:69
+#, kde-format
+msgid "\"%1\" was opened with the default application."
+msgstr "\"%1\" foi aberto com o aplicativo padrão."
+
+#: openurltoolutils.cpp:111
+#, kde-format
+msgid "This URL will be refused: %1"
+msgstr "Esta URL será recusada: %1"
+
+#: openurltoolutils.cpp:115
+#, kde-format
+msgid "URL that will be opened: %1"
+msgstr "URL que será aberta: %1"
+
+#: openurltoolutils.cpp:116 openurltoolutils.cpp:120
+#, kde-format
+msgid "Application that will open it: %1"
+msgstr "Aplicativo que irá abri-la: %1"
+
+#: openurltoolutils.cpp:118
+#, kde-format
+msgid "File that will be opened: %1"
+msgstr "Arquivo que será aberto: %1"
+
+#: openurltoolutils.cpp:122
+#, kde-format
+msgid ""
+"No application is associated with this file type: you will be asked which "
+"one to use."
+msgstr ""
+"Nenhum aplicativo está associado a este tipo de arquivo: será solicitado que "
+"você escolha qual utilizar."
