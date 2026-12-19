@@ -1,8 +1,26 @@
 {
     "KPlugin": {
         "Description": "This tool plugin gives information about a local file or folder (size, type, permissions, dates).",
+        "Description[ca]": "Aquest connector d'eina dona informació sobre un fitxer o carpeta local (mida, tipus, permisos, dates).",
+        "Description[cs]": "Tento nástrojový modul poskytuje informace o místním souboru nebo složce (velikost, typ, oprávnění, data).",
+        "Description[es]": "Este complemento de herramienta proporciona información sobre un archivo o carpeta local (tamaño, tipo, permisos, fechas).",
+        "Description[nl]": "Deze hulpmiddelplug-in biedt informatie over een lokaal bestand of map (grootte, type, rechten, datums).",
+        "Description[pt_BR]": "Este plugin fornece informações sobre um arquivo ou pasta local (tamanho, tipo, permissões, datas).",
+        "Description[ru]": "Этот инструмент выдаёт сведения о локальном файле или папке (размер, тип, права доступа, даты).",
+        "Description[sl]": "Ta vtičnik podaja informacije o lokalni datoteki ali mapi (velikost, vrsta, dovoljenja, datumi).",
+        "Description[tr]": "Bu araç eklentisi, yerel bir dosya veya klasör hakkında bilgi verir (büyüklük, tür, izinler, tarihler).",
+        "Description[uk]": "Цей інструмент-додаток надає відомості щодо локального файла або теки (розмір, тип, права доступу, дати).",
         "EnabledByDefault": false,
         "Name": "Tool File Info Plugin",
+        "Name[ca]": "Connector d'eina d'informació de fitxer",
+        "Name[cs]": "Modul nástroje pro informace o souborech",
+        "Name[es]": "Complemento de la herramienta de información de archivos",
+        "Name[nl]": "Hulpmiddelplug-in voor bestandsinformatie",
+        "Name[pt_BR]": "Plugin da ferramenta de informações de arquivo",
+        "Name[ru]": "Модуль инструмента «Сведения о файле»",
+        "Name[sl]": "Vtičnik za informacije o datoteki orodja",
+        "Name[tr]": "Dosya Bilgisi Aracı Eklentisi",
+        "Name[uk]": "Інструмент «Додаток відомостей щодо файла»",
         "Version": "1.0"
     }
 }
