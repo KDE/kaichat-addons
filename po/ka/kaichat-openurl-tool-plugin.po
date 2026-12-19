@@ -1,0 +1,109 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kaichat-addons package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kaichat-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-16 20:08+0000\n"
+"PO-Revision-Date: 2026-12-18 04:52+0100\n"
+"Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
+"Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
+"Language: ka\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: openurltoolplugin.cpp:22
+msgid ""
+"An http or https URL, or an absolute local file path ('~' is allowed), to "
+"open."
+msgstr ""
+"გასახსნელი http ან https ბმული, ან აბსოლუტური ლოკალური ფაილის ბილიკი ('~' "
+"დაშვებულია)."
+
+#: openurltoolplugin.cpp:33
+#, kde-format
+msgid "Open URL or File"
+msgstr "URL-ის ან ფაილის გახსნა"
+
+#: openurltoolplugin.cpp:38
+#, kde-format
+msgid "Use this tool to open a URL or a file with the default application."
+msgstr ""
+"გამოიყენეთ ეს ხელსაწყო, რომ გახსნათ URL ან ფაილი ნაგულისხმევი აპლიკაციით."
+
+#: openurltoolplugindialog.cpp:16
+#, kde-format
+msgid "Configure Open URL Tool Plugin"
+msgstr "მოირგეთ URL-ის მორგების დამატება"
+
+#: openurltoolpluginjob.cpp:28
+#, kde-format
+msgid "No URL was given."
+msgstr "URL მოწოდებული არ ყოფილა."
+
+#: openurltoolpluginjob.cpp:34
+#, kde-format
+msgid "URLs cannot be opened from a sandboxed application."
+msgstr "სენდბოქსში გაშვებული აპლიკაციიდან URL-ებს ვერ გახსნით."
+
+#: openurltoolpluginjob.cpp:38
+#, kde-format
+msgid "Opening URL…"
+msgstr "URL-ის გახსნა…"
+
+#: openurltoolpluginjob.cpp:53
+#, kde-format
+msgid ""
+"\"%1\" cannot be opened: only http or https URLs, when a web browser is "
+"installed, and absolute paths to existing local files other than programs, "
+"scripts and desktop files are accepted."
+msgstr ""
+"\"%1\"-ის გახსნა შეუძლებელია: მხოლოდ, http ან https URL-ები, როცა "
+"დაყენებულია ბრაუზერი და აბსოლუტური ბილიკები არსებულ ლოკალურ ფაილებამდე. "
+"მიღებულია ყველა ფაილი პროგრამების, სკრიპტების და სამუშაო მაგიდის ფაილების "
+"გარდა."
+
+#: openurltoolpluginjob.cpp:67
+#, kde-format
+msgid "Impossible to open \"%1\": %2"
+msgstr "\"%1\"-ის გახსნა შეუძლებელია: %2"
+
+#: openurltoolpluginjob.cpp:69
+#, kde-format
+msgid "\"%1\" was opened with the default application."
+msgstr "\"%1\" გაიხსნა ნაგულისხმევი აპლიკაციით."
+
+#: openurltoolutils.cpp:111
+#, kde-format
+msgid "This URL will be refused: %1"
+msgstr "ეს URL უარყოფილი იქნება: %1"
+
+#: openurltoolutils.cpp:115
+#, kde-format
+msgid "URL that will be opened: %1"
+msgstr "URL, რომელიც გაიხსნება: %1"
+
+#: openurltoolutils.cpp:116 openurltoolutils.cpp:120
+#, kde-format
+msgid "Application that will open it: %1"
+msgstr "აპლიკაცია, რომელიც მას გახსნის: %1"
+
+#: openurltoolutils.cpp:118
+#, kde-format
+msgid "File that will be opened: %1"
+msgstr "ფაილი, რომელიც გაიხსნება: %1"
+
+#: openurltoolutils.cpp:122
+#, kde-format
+msgid ""
+"No application is associated with this file type: you will be asked which "
+"one to use."
+msgstr ""
+"ამ ფაილის ტიპთან აპლიკაციები ასოცირებული არაა: თქვენ გკითხავენ, რომლის "
+"გამოყენება გსურთ."

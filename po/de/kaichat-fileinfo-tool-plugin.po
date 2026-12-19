@@ -1,0 +1,165 @@
+# German translations for kaichat-addons package
+# German translation for kaichat-addons.
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kaichat-addons package.
+msgid ""
+msgstr ""
+"Project-Id-Version: kaichat-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-17 12:28+0000\n"
+"PO-Revision-Date: 2026-12-18 09:15+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: German <kde-i18n-de@kde.org>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: fileinfotoolplugin.cpp:23
+msgid ""
+"The absolute path ('~' is allowed) of the local file or folder to describe. "
+"If only its name is known, find its path first with search_file_tool."
+msgstr ""
+
+#: fileinfotoolplugin.cpp:35
+#, kde-format
+msgid "File Information"
+msgstr ""
+
+#: fileinfotoolplugin.cpp:40
+#, kde-format
+msgid ""
+"Use this tool to get information about a local file or folder: type, size, "
+"MIME type, permissions, owner and dates."
+msgstr ""
+
+#: fileinfotoolplugindialog.cpp:17
+#, kde-format
+msgid "Configure File Info Tool Plugin"
+msgstr ""
+
+#: fileinfotoolpluginjob.cpp:24
+#, kde-format
+msgid "No path was given."
+msgstr ""
+
+#: fileinfotoolpluginjob.cpp:40
+#, kde-format
+msgid "\"%1\" is not an absolute local path."
+msgstr ""
+
+#: fileinfotoolutils.cpp:21
+#, kde-format
+msgid "yes"
+msgstr ""
+
+#: fileinfotoolutils.cpp:21
+#, kde-format
+msgid "no"
+msgstr ""
+
+#: fileinfotoolutils.cpp:42
+#, kde-format
+msgid "unknown"
+msgstr ""
+
+#: fileinfotoolutils.cpp:84
+#, kde-format
+msgid "\"%1\" does not exist."
+msgstr ""
+
+#: fileinfotoolutils.cpp:88
+#, kde-format
+msgid "Path: %1"
+msgstr ""
+
+#: fileinfotoolutils.cpp:90
+#, kde-format
+msgid "Type: symbolic link to %1"
+msgstr ""
+
+#: fileinfotoolutils.cpp:92
+#, kde-format
+msgid "The target of the link does not exist."
+msgstr ""
+
+#: fileinfotoolutils.cpp:98
+#, kde-format
+msgid "Kind: folder"
+msgstr ""
+
+#: fileinfotoolutils.cpp:100
+#, kde-format
+msgid "Number of entries: %1"
+msgstr ""
+
+#: fileinfotoolutils.cpp:102
+#, kde-format
+msgid "Kind: regular file"
+msgstr ""
+
+#: fileinfotoolutils.cpp:102
+#, kde-format
+msgid "Kind: special file"
+msgstr ""
+
+#: fileinfotoolutils.cpp:103
+#, kde-format
+msgid "Size: %1 bytes (%2)"
+msgstr ""
+
+#: fileinfotoolutils.cpp:106
+#, kde-format
+msgid "MIME type: %1 (%2)"
+msgstr ""
+
+#: fileinfotoolutils.cpp:107
+#, kde-format
+msgid "Permissions: %1"
+msgstr ""
+
+#: fileinfotoolutils.cpp:108
+#, kde-format
+msgid "Owner: %1"
+msgstr ""
+
+#: fileinfotoolutils.cpp:109
+#, kde-format
+msgid "Group: %1"
+msgstr ""
+
+#: fileinfotoolutils.cpp:110
+#, kde-format
+msgid "Readable by the current user: %1"
+msgstr ""
+
+#: fileinfotoolutils.cpp:111
+#, kde-format
+msgid "Writable by the current user: %1"
+msgstr ""
+
+#: fileinfotoolutils.cpp:112
+#, kde-format
+msgid "Executable by the current user: %1"
+msgstr ""
+
+#: fileinfotoolutils.cpp:113
+#, kde-format
+msgid "Hidden: %1"
+msgstr ""
+
+#: fileinfotoolutils.cpp:114
+#, kde-format
+msgid "Created: %1"
+msgstr ""
+
+#: fileinfotoolutils.cpp:115
+#, kde-format
+msgid "Last modified: %1"
+msgstr ""
+
+#: fileinfotoolutils.cpp:116
+#, kde-format
+msgid "Last read: %1"
+msgstr ""
