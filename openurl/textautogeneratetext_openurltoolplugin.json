@@ -1,6 +1,7 @@
 {
     "KPlugin": {
         "Description": "This tool plugin opens a URL or a file with the default application.",
+        "Description[ar]": "يفتح ملحق الأداة هذا رابطًا أو ملفًا بالتطبيق المبدئي.",
         "Description[ca]": "Aquest connector d'eina obre un URL o un fitxer amb l'aplicació predeterminada.",
         "Description[cs]": "Tento modul otevře URL adresu nebo soubor ve výchozí aplikaci.",
         "Description[es]": "Este complemento de herramienta abre una URL o un archivo con la aplicación predeterminada.",
@@ -14,6 +15,7 @@
         "Description[zh_CN]": "此工具插件可用默认应用程序打开 URL 或文件。",
         "EnabledByDefault": false,
         "Name": "Tool Open URL Plugin",
+        "Name[ar]": "ملحق فتح الروابط للأداة",
         "Name[ca]": "Connector d'eina d'obrir un URL",
         "Name[cs]": "Modul nástroje otevírání URL",
         "Name[es]": "Complemento de la herramienta de abrir URL",
