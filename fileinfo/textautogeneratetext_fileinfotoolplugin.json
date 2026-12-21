@@ -12,6 +12,7 @@
         "Description[sl]": "Ta vtičnik podaja informacije o lokalni datoteki ali mapi (velikost, vrsta, dovoljenja, datumi).",
         "Description[tr]": "Bu araç eklentisi, yerel bir dosya veya klasör hakkında bilgi verir (büyüklük, tür, izinler, tarihler).",
         "Description[uk]": "Цей інструмент-додаток надає відомості щодо локального файла або теки (розмір, тип, права доступу, дати).",
+        "Description[uz]": "Uşbu vosita plagini mahalliy fayl yoki jild haqida maʼlumot beradi (hajmi, turi, huquqlari, sanalari).",
         "EnabledByDefault": false,
         "Name": "Tool File Info Plugin",
         "Name[ar]": "ملحق معلومات الملفات للأداة",
@@ -25,6 +26,7 @@
         "Name[sl]": "Vtičnik za informacije o datoteki orodja",
         "Name[tr]": "Dosya Bilgisi Aracı Eklentisi",
         "Name[uk]": "Інструмент «Додаток відомостей щодо файла»",
+        "Name[uz]": "Fayl maʼlumotlari vositasi plagini",
         "Version": "1.0"
     }
 }

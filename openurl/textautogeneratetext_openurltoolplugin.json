@@ -12,6 +12,7 @@
         "Description[sl]": "Ta vtičnik odpre spletni naslov ali datoteko s privzeto aplikacijo.",
         "Description[tr]": "Bu araç eklentisi, varsayılan uygulama ile bir URL veya dosya açar.",
         "Description[uk]": "Цей інструмент-додаток відкриває адресу або файл за допомогою типової програми.",
+        "Description[uz]": "Uşbu vosita plagini URL yoki faylni standart ilova bilan oçadi.",
         "Description[zh_CN]": "此工具插件可用默认应用程序打开 URL 或文件。",
         "EnabledByDefault": false,
         "Name": "Tool Open URL Plugin",
@@ -26,6 +27,7 @@
         "Name[sl]": "Vtičnik za odpiranje URL-jev",
         "Name[tr]": "URL Aç Aracı Eklentisi",
         "Name[uk]": "Інструмент «Додаток відкриття адрес»",
+        "Name[uz]": "URL oçiş vositasi plagini",
         "Name[zh_CN]": "工具打开网址插件",
         "Version": "1.0"
     }
