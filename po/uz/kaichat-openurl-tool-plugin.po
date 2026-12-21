@@ -1,0 +1,107 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the kaichat-addons package.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kaichat-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-16 20:08+0000\n"
+"PO-Revision-Date: 2026-12-20 16:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: openurltoolplugin.cpp:22
+msgid ""
+"An http or https URL, or an absolute local file path ('~' is allowed), to "
+"open."
+msgstr ""
+"Oçiş uçun http yoki https URL manzili yoxud mutlaq mahalliy fayl yöli ('~' "
+"ga ruxsat berilgan)."
+
+#: openurltoolplugin.cpp:33
+#, kde-format
+msgid "Open URL or File"
+msgstr "URL yoki faylni oçiş"
+
+#: openurltoolplugin.cpp:38
+#, kde-format
+msgid "Use this tool to open a URL or a file with the default application."
+msgstr ""
+"URL yoki faylni standart ilova bilan oçiş uçun uşbu vositadan foydalaning."
+
+#: openurltoolplugindialog.cpp:16
+#, kde-format
+msgid "Configure Open URL Tool Plugin"
+msgstr "URL oçiş vositasi plaginini sozlaş"
+
+#: openurltoolpluginjob.cpp:28
+#, kde-format
+msgid "No URL was given."
+msgstr "URL körsatilmadi."
+
+#: openurltoolpluginjob.cpp:34
+#, kde-format
+msgid "URLs cannot be opened from a sandboxed application."
+msgstr "URL manzillarini izolyatsiya qilingan ilovadan oçib bölmaydi."
+
+#: openurltoolpluginjob.cpp:38
+#, kde-format
+msgid "Opening URL…"
+msgstr "URL oçilmoqda…"
+
+#: openurltoolpluginjob.cpp:53
+#, kde-format
+msgid ""
+"\"%1\" cannot be opened: only http or https URLs, when a web browser is "
+"installed, and absolute paths to existing local files other than programs, "
+"scripts and desktop files are accepted."
+msgstr ""
+"\"%1\" ni oçib bölmaydi: faqat veb-brauzer örnatilganda http yoki https URL "
+"manzillari hamda dasturlar, skriptlar va desktop fayllaridan boşqa mavjud "
+"mahalliy fayllarning mutlaq yöllari qabul qilinadi."
+
+#: openurltoolpluginjob.cpp:67
+#, kde-format
+msgid "Impossible to open \"%1\": %2"
+msgstr "\"%1\" ni oçib bölmaydi: %2"
+
+#: openurltoolpluginjob.cpp:69
+#, kde-format
+msgid "\"%1\" was opened with the default application."
+msgstr "\"%1\" standart ilova bilan oçildi."
+
+#: openurltoolutils.cpp:111
+#, kde-format
+msgid "This URL will be refused: %1"
+msgstr "Uşbu URL rad etiladi: %1"
+
+#: openurltoolutils.cpp:115
+#, kde-format
+msgid "URL that will be opened: %1"
+msgstr "Oçiladigan URL: %1"
+
+#: openurltoolutils.cpp:116 openurltoolutils.cpp:120
+#, kde-format
+msgid "Application that will open it: %1"
+msgstr "Uni oçadigan ilova: %1"
+
+#: openurltoolutils.cpp:118
+#, kde-format
+msgid "File that will be opened: %1"
+msgstr "Oçiladigan fayl: %1"
+
+#: openurltoolutils.cpp:122
+#, kde-format
+msgid ""
+"No application is associated with this file type: you will be asked which "
+"one to use."
+msgstr ""
+"Bu fayl turi bilan heç qanday ilova boğlanmagan: qaysi biridan foydalaniş "
+"söraladi."
