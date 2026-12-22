@@ -1,0 +1,110 @@
+# Czech translations for kaichat-addons package.
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kaichat-addons package.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kaichat-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-16 20:08+0000\n"
+"PO-Revision-Date: 2026-12-21 17:18+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Lokalize 26.12.0\n"
+
+#: openurltoolplugin.cpp:22
+msgid ""
+"An http or https URL, or an absolute local file path ('~' is allowed), to "
+"open."
+msgstr ""
+"URL adresa typu http nebo https, případně absolutní cesta k místnímu souboru "
+"(použití znaku '~' je povoleno), kterou je třebaotevřít."
+
+#: openurltoolplugin.cpp:33
+#, kde-format
+msgid "Open URL or File"
+msgstr "Otevřít URL nebo soubor"
+
+#: openurltoolplugin.cpp:38
+#, kde-format
+msgid "Use this tool to open a URL or a file with the default application."
+msgstr ""
+"Pomocí tohoto nástroje můžete otevřít adresu URL nebo soubor ve výchozí "
+"aplikaci."
+
+#: openurltoolplugindialog.cpp:16
+#, kde-format
+msgid "Configure Open URL Tool Plugin"
+msgstr "Nastavení modulu pro otevření URL"
+
+#: openurltoolpluginjob.cpp:28
+#, kde-format
+msgid "No URL was given."
+msgstr "Nebyla zadána žádná URL adresa."
+
+#: openurltoolpluginjob.cpp:34
+#, kde-format
+msgid "URLs cannot be opened from a sandboxed application."
+msgstr "URL adresy nelze otevírat z aplikace v izolovaném prostředí."
+
+#: openurltoolpluginjob.cpp:38
+#, kde-format
+msgid "Opening URL…"
+msgstr "Otevírání URL…"
+
+#: openurltoolpluginjob.cpp:53
+#, kde-format
+msgid ""
+"\"%1\" cannot be opened: only http or https URLs, when a web browser is "
+"installed, and absolute paths to existing local files other than programs, "
+"scripts and desktop files are accepted."
+msgstr ""
+"\"%1\" nelze otevřít: jsou povoleny pouze adresy URL typu http nebo https, "
+"pokud je nainstalován webový prohlížeč,a absolutní cesty k existujícím "
+"lokálním souborům, s výjimkou programů,skriptů a souborů na ploše."
+
+#: openurltoolpluginjob.cpp:67
+#, kde-format
+msgid "Impossible to open \"%1\": %2"
+msgstr "Nelze otevřít \"%1\": %2"
+
+#: openurltoolpluginjob.cpp:69
+#, kde-format
+msgid "\"%1\" was opened with the default application."
+msgstr "\"%1\" byl otevřen ve výchozí aplikaci."
+
+#: openurltoolutils.cpp:111
+#, kde-format
+msgid "This URL will be refused: %1"
+msgstr "Tato URL adresa bude odmítnuta: %1"
+
+#: openurltoolutils.cpp:115
+#, kde-format
+msgid "URL that will be opened: %1"
+msgstr "URL, která se otevře: %1"
+
+#: openurltoolutils.cpp:116 openurltoolutils.cpp:120
+#, kde-format
+msgid "Application that will open it: %1"
+msgstr "Aplikace, která ji otevře: %1"
+
+#: openurltoolutils.cpp:118
+#, kde-format
+msgid "File that will be opened: %1"
+msgstr "Soubor, který se otevře: %1"
+
+#: openurltoolutils.cpp:122
+#, kde-format
+msgid ""
+"No application is associated with this file type: you will be asked which "
+"one to use."
+msgstr ""
+"K tomuto typu souboru není přiřazena žádná aplikace: budete dotázáni, "
+"kterouaplikaci chcete použít."

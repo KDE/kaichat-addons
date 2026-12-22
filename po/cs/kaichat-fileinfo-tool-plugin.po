@@ -1,0 +1,173 @@
+# Czech translations for kaichat-addons package.
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kaichat-addons package.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kaichat-addons\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-17 12:28+0000\n"
+"PO-Revision-Date: 2026-12-21 17:23+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
+"Language: cs\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Generator: Lokalize 26.12.0\n"
+
+#: fileinfotoolplugin.cpp:23
+msgid ""
+"The absolute path ('~' is allowed) of the local file or folder to describe. "
+"If only its name is known, find its path first with search_file_tool."
+msgstr ""
+"Absolutní cesta (použití znaku '~' je povoleno) k místnímu souboru nebo "
+"složce, kterou chcete popsat.Pokud znáte pouze její název, nejprve ji "
+"vyhledejte pomocí funkce search_file_tool."
+
+#: fileinfotoolplugin.cpp:35
+#, kde-format
+msgid "File Information"
+msgstr "Informace o souboru"
+
+#: fileinfotoolplugin.cpp:40
+#, kde-format
+msgid ""
+"Use this tool to get information about a local file or folder: type, size, "
+"MIME type, permissions, owner and dates."
+msgstr ""
+"Pomocí tohoto nástroje můžete získat informace o místním souboru nebo "
+"složce: typ, velikost,typ MIME, oprávnění, vlastník a data."
+
+#: fileinfotoolplugindialog.cpp:17
+#, kde-format
+msgid "Configure File Info Tool Plugin"
+msgstr "Nastavení modulu informací o souborech"
+
+#: fileinfotoolpluginjob.cpp:24
+#, kde-format
+msgid "No path was given."
+msgstr "Nebyla zadána žádná cesta."
+
+#: fileinfotoolpluginjob.cpp:40
+#, kde-format
+msgid "\"%1\" is not an absolute local path."
+msgstr "\"%1\" není absolutní lokální cesta."
+
+#: fileinfotoolutils.cpp:21
+#, kde-format
+msgid "yes"
+msgstr "ano"
+
+#: fileinfotoolutils.cpp:21
+#, kde-format
+msgid "no"
+msgstr "ne"
+
+#: fileinfotoolutils.cpp:42
+#, kde-format
+msgid "unknown"
+msgstr "neznámé"
+
+#: fileinfotoolutils.cpp:84
+#, kde-format
+msgid "\"%1\" does not exist."
+msgstr "\"%1\" neexistuje.."
+
+#: fileinfotoolutils.cpp:88
+#, kde-format
+msgid "Path: %1"
+msgstr "Cesta: %1"
+
+#: fileinfotoolutils.cpp:90
+#, kde-format
+msgid "Type: symbolic link to %1"
+msgstr "Typ: symbolický odkaz na %1"
+
+#: fileinfotoolutils.cpp:92
+#, kde-format
+msgid "The target of the link does not exist."
+msgstr "Cíl odkazu neexistuje."
+
+#: fileinfotoolutils.cpp:98
+#, kde-format
+msgid "Kind: folder"
+msgstr "Typ: složka"
+
+#: fileinfotoolutils.cpp:100
+#, kde-format
+msgid "Number of entries: %1"
+msgstr "Počet záznamů: %1"
+
+#: fileinfotoolutils.cpp:102
+#, kde-format
+msgid "Kind: regular file"
+msgstr "Typ: běžný soubor"
+
+#: fileinfotoolutils.cpp:102
+#, kde-format
+msgid "Kind: special file"
+msgstr "Typ: speciální soubor"
+
+#: fileinfotoolutils.cpp:103
+#, kde-format
+msgid "Size: %1 bytes (%2)"
+msgstr "Velikost: %1 bajtů (%2)"
+
+#: fileinfotoolutils.cpp:106
+#, kde-format
+msgid "MIME type: %1 (%2)"
+msgstr "Typ MIME: %1 (%2)"
+
+#: fileinfotoolutils.cpp:107
+#, kde-format
+msgid "Permissions: %1"
+msgstr "Oprávnění: %1"
+
+#: fileinfotoolutils.cpp:108
+#, kde-format
+msgid "Owner: %1"
+msgstr "Vlastník : %1"
+
+#: fileinfotoolutils.cpp:109
+#, kde-format
+msgid "Group: %1"
+msgstr "Skupina: %1"
+
+#: fileinfotoolutils.cpp:110
+#, kde-format
+msgid "Readable by the current user: %1"
+msgstr "Čitelné pro aktuálního uživatele: %1"
+
+#: fileinfotoolutils.cpp:111
+#, kde-format
+msgid "Writable by the current user: %1"
+msgstr "Zapisovatelné pro aktuálního uživatele: %1"
+
+#: fileinfotoolutils.cpp:112
+#, kde-format
+msgid "Executable by the current user: %1"
+msgstr "Spustitelné pro aktuálního uživatele: %1"
+
+#: fileinfotoolutils.cpp:113
+#, kde-format
+msgid "Hidden: %1"
+msgstr "Skryté: %1"
+
+#: fileinfotoolutils.cpp:114
+#, kde-format
+msgid "Created: %1"
+msgstr "Vytvořeno: %1"
+
+#: fileinfotoolutils.cpp:115
+#, kde-format
+msgid "Last modified: %1"
+msgstr "Poslední změna: %1"
+
+#: fileinfotoolutils.cpp:116
+#, kde-format
+msgid "Last read: %1"
+msgstr "Poslední načtení: %1"
