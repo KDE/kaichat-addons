@@ -1,0 +1,108 @@
+# Latvian translation for kaichat-addons.
+# This file is distributed under the same license as the kaichat-addons package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kaichat-openurl-tool-plugin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-16 20:08+0000\n"
+"PO-Revision-Date: 2026-12-20 13:07+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: openurltoolplugin.cpp:22
+msgid ""
+"An http or https URL, or an absolute local file path ('~' is allowed), to "
+"open."
+msgstr ""
+"Atveramais http vai https URL vai absolūtais lokālās datnes ceļš (drīkst "
+"lietot „~“)."
+
+#: openurltoolplugin.cpp:33
+#, kde-format
+msgid "Open URL or File"
+msgstr "Atvērt URL vai datni"
+
+#: openurltoolplugin.cpp:38
+#, kde-format
+msgid "Use this tool to open a URL or a file with the default application."
+msgstr ""
+"Izmantojiet šo rīku, lai atvērtu URL vai datni ar noklusējuma lietotni."
+
+#: openurltoolplugindialog.cpp:16
+#, kde-format
+msgid "Configure Open URL Tool Plugin"
+msgstr "Konfigurēt URL atvēršanas rīka spraudni"
+
+#: openurltoolpluginjob.cpp:28
+#, kde-format
+msgid "No URL was given."
+msgstr "URL nav norādīts."
+
+#: openurltoolpluginjob.cpp:34
+#, kde-format
+msgid "URLs cannot be opened from a sandboxed application."
+msgstr "No smilškastē darbināmas lietotnes URL atvērt nevar."
+
+#: openurltoolpluginjob.cpp:38
+#, kde-format
+msgid "Opening URL…"
+msgstr "Atver URL…"
+
+#: openurltoolpluginjob.cpp:53
+#, kde-format
+msgid ""
+"\"%1\" cannot be opened: only http or https URLs, when a web browser is "
+"installed, and absolute paths to existing local files other than programs, "
+"scripts and desktop files are accepted."
+msgstr ""
+"„%1“ nevar atvērt: pieņem tikai http vai https URL (ja ir instalēts tīmekļa "
+"pārlūks) un absolūtus ceļus uz esošām lokālām datnēm, kas nav programmas, "
+"skripti vai darbvirsmas datnes."
+
+#: openurltoolpluginjob.cpp:67
+#, kde-format
+msgid "Impossible to open \"%1\": %2"
+msgstr "„%1“ nav iespējams atvērt: %2"
+
+#: openurltoolpluginjob.cpp:69
+#, kde-format
+msgid "\"%1\" was opened with the default application."
+msgstr "„%1“ tika atvērts ar noklusējuma lietotni."
+
+#: openurltoolutils.cpp:111
+#, kde-format
+msgid "This URL will be refused: %1"
+msgstr "Šis URL tiks noraidīts: %1"
+
+#: openurltoolutils.cpp:115
+#, kde-format
+msgid "URL that will be opened: %1"
+msgstr "URL, kas tiks atvērts: %1"
+
+#: openurltoolutils.cpp:116 openurltoolutils.cpp:120
+#, kde-format
+msgid "Application that will open it: %1"
+msgstr "Lietotne, kas to atvērs: %1"
+
+#: openurltoolutils.cpp:118
+#, kde-format
+msgid "File that will be opened: %1"
+msgstr "Datne, kas tiks atvērta: %1"
+
+#: openurltoolutils.cpp:122
+#, kde-format
+msgid ""
+"No application is associated with this file type: you will be asked which "
+"one to use."
+msgstr ""
+"Šim datnes tipam nav piesaistīta neviena lietotne: jums tiks jautāts, kuru "
+"izmantot."
