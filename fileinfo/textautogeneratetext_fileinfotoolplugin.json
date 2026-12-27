@@ -15,6 +15,7 @@
         "Description[tr]": "Bu araç eklentisi, yerel bir dosya veya klasör hakkında bilgi verir (büyüklük, tür, izinler, tarihler).",
         "Description[uk]": "Цей інструмент-додаток надає відомості щодо локального файла або теки (розмір, тип, права доступу, дати).",
         "Description[uz]": "Uşbu vosita plagini mahalliy fayl yoki jild haqida maʼlumot beradi (hajmi, turi, huquqlari, sanalari).",
+        "Description[zh_CN]": "此工具插件可提供本地文件或文件夹的信息 (大小、类型、权限、日期)。",
         "EnabledByDefault": false,
         "Name": "Tool File Info Plugin",
         "Name[ar]": "ملحق معلومات الملفات للأداة",
@@ -31,6 +32,7 @@
         "Name[tr]": "Dosya Bilgisi Aracı Eklentisi",
         "Name[uk]": "Інструмент «Додаток відомостей щодо файла»",
         "Name[uz]": "Fayl maʼlumotlari vositasi plagini",
+        "Name[zh_CN]": "工具文件信息插件",
         "Version": "1.0"
     }
 }
