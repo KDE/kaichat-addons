@@ -22,8 +22,7 @@ QString WeatherToolPluginUtils::convertWeatherEnumToString(WeatherEnum type)
     case Unknown:
         break;
     }
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 WeatherToolPluginUtils::WeatherEnum WeatherToolPluginUtils::convertStringToWeatherEnum(const QString &str)
@@ -53,8 +52,7 @@ QString WeatherToolPluginUtils::convertPropertyNameEnumToString(WeatherToolPlugi
     case WeatherToolPluginUtils::PropertyNameEnum::WeatherInfo:
         return u"weatherinfo"_s;
     }
-    Q_UNREACHABLE();
-    return {};
+    Q_UNREACHABLE_RETURN({});
 }
 
 WeatherToolPluginUtils::PropertyNameEnum WeatherToolPluginUtils::convertStringToPropertyNameEnum(const QString &str)
