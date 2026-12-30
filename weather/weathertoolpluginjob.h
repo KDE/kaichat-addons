@@ -19,4 +19,5 @@ public:
 
 private:
     void getWeatherFromCity(const KWeatherCore::LocationQueryResult &city, WeatherToolPluginUtils::WeatherEnum weatherInfo);
+    void setResult(const QString &resultStr);
 };

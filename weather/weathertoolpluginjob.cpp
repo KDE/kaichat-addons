@@ -45,15 +45,7 @@ void WeatherToolPluginJob::start()
         }
     }
     if (city.isEmpty() || (weatherInfo == WeatherToolPluginUtils::WeatherEnum::Unknown)) {
-        const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
-            .content = i18n("No city found."),
-            .messageUuid = mMessageUuid,
-            .chatId = mChatId,
-            .toolIdentifier = mToolIdentifier,
-            .attachementInfoList = {},
-        };
-        Q_EMIT finished(info);
-        deleteLater();
+        setResult(i18n("No city found."));
         return;
     }
     KWeatherCore::LocationQuery *locationSource = new KWeatherCore::LocationQuery(this);
@@ -61,8 +53,8 @@ void WeatherToolPluginJob::start()
     connect(reply, &KWeatherCore::LocationQueryReply::finished, this, [this, reply, weatherInfo]() {
         reply->deleteLater();
         if (reply->error() != KWeatherCore::LocationQueryReply::NoError) {
-            qCDebug(WEATHER_TOOL_LOG) << "can't find this place";
-            deleteLater();
+            qCDebug(WEATHER_TOOL_LOG) << "can't find this place:" << reply->errorMessage();
+            setResult(i18n("No location found."));
             return;
         }
 
@@ -70,15 +62,7 @@ void WeatherToolPluginJob::start()
         if (!result.empty()) {
             getWeatherFromCity(result.front(), weatherInfo);
         } else {
-            const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
-                .content = {},
-                .messageUuid = mMessageUuid,
-                .chatId = mChatId,
-                .toolIdentifier = mToolIdentifier,
-                .attachementInfoList = {},
-            };
-            Q_EMIT finished(info);
-            deleteLater();
+            setResult(i18n("No location found."));
         }
     });
 }
@@ -88,7 +72,18 @@ void WeatherToolPluginJob::getWeatherFromCity(const KWeatherCore::LocationQueryR
     auto weatherForecastSource = new KWeatherCore::WeatherForecastSource(this);
     KWeatherCore::PendingWeatherForecast *reply = weatherForecastSource->requestData(city);
     connect(reply, &KWeatherCore::PendingWeatherForecast::finished, this, [this, reply, weatherInfo]() {
+        if (reply->error() != KWeatherCore::Reply::NoError) {
+            qCWarning(WEATHER_TOOL_LOG) << "Error during getting weather info:" << reply->errorMessage();
+            setResult(reply->errorMessage());
+            reply->deleteLater();
+            return;
+        }
         const auto result = reply->value();
+        if (result.dailyWeatherForecast().empty()) {
+            setResult(i18n("No weather forecast found."));
+            reply->deleteLater();
+            return;
+        }
         const auto dailyWeatherForecast = result.dailyWeatherForecast().front();
         // qDebug() << " result " << dailyWeatherForecast.weatherDescription() << " weatherInfo " << weatherInfo;
         QString resultStr;
@@ -111,17 +106,23 @@ void WeatherToolPluginJob::getWeatherFromCity(const KWeatherCore::LocationQueryR
             resultStr = i18n("The uv index is %1", dailyWeatherForecast.uvIndex());
             break;
         }
-        const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
-            .content = resultStr,
-            .messageUuid = mMessageUuid,
-            .chatId = mChatId,
-            .toolIdentifier = mToolIdentifier,
-            .attachementInfoList = {},
-        };
-
-        Q_EMIT finished(info);
-        deleteLater();
+        setResult(resultStr);
+        reply->deleteLater();
     });
+}
+
+void WeatherToolPluginJob::setResult(const QString &resultStr)
+{
+    const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
+        .content = resultStr,
+        .messageUuid = mMessageUuid,
+        .chatId = mChatId,
+        .toolIdentifier = mToolIdentifier,
+        .attachementInfoList = {},
+    };
+
+    Q_EMIT finished(info);
+    deleteLater();
 }
 
 #include "moc_weathertoolpluginjob.cpp"
