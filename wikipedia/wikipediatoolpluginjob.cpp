@@ -21,10 +21,10 @@ WikipediaToolPluginJob::~WikipediaToolPluginJob() = default;
 
 void WikipediaToolPluginJob::start()
 {
-    qDebug() << " void WikipediaToolPluginJob::start() ";
     if (!canStart()) {
-        qWarning() << " Impossible to start WikipediaToolPluginJob" << *this;
-        deleteLater();
+        qCWarning(WIKIPEDIA_TOOL_LOG) << " Impossible to start WikipediaToolPluginJob" << *this;
+
+        setResult(i18n("Impossible to start job."));
         return;
     }
 
@@ -44,15 +44,7 @@ void WikipediaToolPluginJob::start()
     }
 
     if (title.isEmpty()) {
-        const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
-            .content = i18n("No title found"),
-            .messageUuid = mMessageUuid,
-            .chatId = mChatId,
-            .toolIdentifier = mToolIdentifier,
-            .attachementInfoList = {},
-        };
-        Q_EMIT finished(info);
-        deleteLater();
+        setResult(i18n("No title found"));
         return;
     }
     downloadWikipediaContent(title);
@@ -60,30 +52,34 @@ void WikipediaToolPluginJob::start()
 
 void WikipediaToolPluginJob::downloadWikipediaContent(const QString &title)
 {
-    const QUrl url = QUrl(QStringLiteral("https://api.wikimedia.org/core/v1/wikipedia/en/search/title?q=%1&limit=1").arg(title));
+    const QUrl url = QUrl(
+        QStringLiteral("https://api.wikimedia.org/core/v1/wikipedia/en/search/title?q=%1&limit=1").arg(QString::fromLatin1(QUrl::toPercentEncoding(title))));
     auto job = KIO::get(url, KIO::NoReload, KIO::HideProgressInfo);
-    connect(job, &KIO::TransferJob::data, this, [this](KIO::Job *job, const QByteArray &data) {
+    connect(job, &KIO::TransferJob::data, this, [this]([[maybe_unused]] KJob *job, const QByteArray &data) {
         mData += data;
-        qDebug() << " data " << data;
+        // qDebug() << " data " << data;
     });
     connect(job, &KIO::TransferJob::result, this, [this](KJob *job) {
         if (job->error()) {
-            qDebug() << "Error:" << job->errorString();
-            Q_EMIT finished({});
-            deleteLater();
+            setResult(job->errorString());
         } else {
-            qDebug() << "Download completed successfully!";
-            const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
-                .content = QString::fromUtf8(mData),
-                .messageUuid = mMessageUuid,
-                .chatId = mChatId,
-                .toolIdentifier = mToolIdentifier,
-                .attachementInfoList = {},
-            };
-            Q_EMIT finished(info);
-            deleteLater();
+            setResult(QString::fromUtf8(mData));
         }
     });
+}
+
+void WikipediaToolPluginJob::setResult(const QString &resultStr)
+{
+    const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
+        .content = resultStr,
+        .messageUuid = mMessageUuid,
+        .chatId = mChatId,
+        .toolIdentifier = mToolIdentifier,
+        .attachementInfoList = {},
+    };
+
+    Q_EMIT finished(info);
+    deleteLater();
 }
 
 #include "moc_wikipediatoolpluginjob.cpp"

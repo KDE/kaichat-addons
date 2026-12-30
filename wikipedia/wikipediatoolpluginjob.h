@@ -17,5 +17,6 @@ public:
 
 private:
     void downloadWikipediaContent(const QString &title);
+    void setResult(const QString &resultStr);
     QByteArray mData;
 };

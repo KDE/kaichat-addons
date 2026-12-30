@@ -23,7 +23,7 @@ void WeatherToolPluginJob::start()
     qCDebug(WEATHER_TOOL_LOG) << " void WeatherToolPluginJob::start() ";
     if (!canStart()) {
         qCWarning(WEATHER_TOOL_LOG) << " Impossible to start WeatherToolPluginJob" << *this;
-        deleteLater();
+        setResult(i18n("Impossible to start job."));
         return;
     }
     Q_EMIT toolInProgress(i18n("Get Current Weather."));
