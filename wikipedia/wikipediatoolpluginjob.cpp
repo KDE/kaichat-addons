@@ -73,6 +73,14 @@ void WikipediaToolPluginJob::downloadWikipediaContent(const QString &title)
             deleteLater();
         } else {
             qDebug() << "Download completed successfully!";
+            const TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolPluginInfo info{
+                .content = QString::fromUtf8(mData),
+                .messageUuid = mMessageUuid,
+                .chatId = mChatId,
+                .toolIdentifier = mToolIdentifier,
+                .attachementInfoList = {},
+            };
+            Q_EMIT finished(info);
             deleteLater();
         }
     });
