@@ -5,6 +5,7 @@
 */
 #pragma once
 #include <QString>
+#include <cstdint>
 
 namespace WeatherToolPluginUtils
 {
@@ -28,4 +29,4 @@ enum PropertyNameEnum : int8_t {
 
 [[nodiscard]] QString convertPropertyNameEnumToString(WeatherToolPluginUtils::PropertyNameEnum type);
 [[nodiscard]] WeatherToolPluginUtils::PropertyNameEnum convertStringToPropertyNameEnum(const QString &str);
-};
+}

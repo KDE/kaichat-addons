@@ -5,9 +5,12 @@
 */
 #pragma once
 #include "weathertoolpluginutils.h"
-#include <KWeatherCore/LocationQueryResult>
 #include <QObject>
 #include <TextAutoGenerateText/TextAutoGenerateTextToolPluginJob>
+namespace KWeatherCore
+{
+class LocationQueryResult;
+}
 class WeatherToolPluginJob : public TextAutoGenerateText::TextAutoGenerateTextToolPluginJob
 {
     Q_OBJECT

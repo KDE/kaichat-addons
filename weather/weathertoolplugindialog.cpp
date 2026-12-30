@@ -5,6 +5,7 @@
 */
 #include "weathertoolplugindialog.h"
 #include "weathertoolpluginwidget.h"
+#include <KLocalizedString>
 #include <QBoxLayout>
 #include <QDialogButtonBox>
 #include <TextAutoGenerateText/TextAutoGenerateTextToolPlugin>

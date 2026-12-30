@@ -21,4 +21,4 @@ namespace FileInfoToolUtils
  * owner and dates, one "name: value" line each, or a message saying it doesn't exist.
  */
 [[nodiscard]] QString fileInformation(const QString &path);
-};
+}

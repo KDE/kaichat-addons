@@ -34,4 +34,4 @@ struct ResolvedUrl {
  * Returns \a str with invisible or unassigned characters replaced by their code point, as "\\uXXXX" or "\\UXXXXXXXX".
  */
 [[nodiscard]] QString escapeInvisibleCharacters(const QString &str);
-};
+}

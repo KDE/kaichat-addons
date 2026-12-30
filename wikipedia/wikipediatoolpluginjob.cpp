@@ -10,6 +10,9 @@
 
 #include <KIO/Job>
 #include <KIO/TransferJob>
+#include <KLocalizedString>
+#include <QDebug>
+#include <QUrl>
 
 using namespace Qt::Literals::StringLiterals;
 WikipediaToolPluginJob::WikipediaToolPluginJob(QObject *parent)

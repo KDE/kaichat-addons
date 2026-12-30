@@ -4,6 +4,7 @@
   SPDX-License-Identifier: GPL-2.0-or-later
 */
 #pragma once
+#include <QByteArray>
 #include <QObject>
 #include <TextAutoGenerateText/TextAutoGenerateTextToolPluginJob>
 class WikipediaToolPluginJob : public TextAutoGenerateText::TextAutoGenerateTextToolPluginJob

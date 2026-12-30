@@ -8,6 +8,7 @@
 #include "weathertoolplugindialog.h"
 #include "weathertoolpluginjob.h"
 #include "weathertoolpluginutils.h"
+#include <KLocalizedString>
 #include <KPluginFactory>
 K_PLUGIN_CLASS_WITH_JSON(WeatherToolPlugin, "textautogeneratetext_weatherplugin.json")
 

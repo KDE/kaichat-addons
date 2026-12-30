@@ -5,6 +5,7 @@
 */
 #include "wikipediatoolplugindialog.h"
 #include "wikipediatoolpluginwidget.h"
+#include <KLocalizedString>
 #include <QBoxLayout>
 #include <QDialogButtonBox>
 #include <TextAutoGenerateText/TextAutoGenerateTextToolPlugin>

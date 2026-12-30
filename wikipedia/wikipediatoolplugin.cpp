@@ -8,6 +8,7 @@
 #include "wikipediatoolplugindialog.h"
 #include "wikipediatoolpluginjob.h"
 #include "wikipediatoolutils.h"
+#include <KLocalizedString>
 #include <KPluginFactory>
 K_PLUGIN_CLASS_WITH_JSON(WikipediaToolPlugin, "textautogeneratetext_wikipediatoolplugin.json")
 

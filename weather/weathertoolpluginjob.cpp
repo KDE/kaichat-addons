@@ -6,8 +6,10 @@
 
 #include "weathertoolpluginjob.h"
 #include "weather_tool_debug.h"
+#include <KLocalizedString>
 #include <KWeatherCore/LocationQuery>
 #include <KWeatherCore/LocationQueryReply>
+#include <KWeatherCore/LocationQueryResult>
 #include <KWeatherCore/WeatherForecastSource>
 #include <QDebug>
 using namespace Qt::Literals::StringLiterals;

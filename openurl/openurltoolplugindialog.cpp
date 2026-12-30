@@ -5,6 +5,7 @@
 */
 #include "openurltoolplugindialog.h"
 #include "openurltoolpluginwidget.h"
+#include <KLocalizedString>
 #include <QBoxLayout>
 #include <QDialogButtonBox>
 #include <TextAutoGenerateText/TextAutoGenerateTextToolPlugin>
