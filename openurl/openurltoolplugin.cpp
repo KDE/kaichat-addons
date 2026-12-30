@@ -53,12 +53,12 @@ int OpenUrlToolPlugin::order() const
 {
     return 30;
 }
-
+#if TEXTAUTOGENERATETEXT_VERSION >= QT_VERSION_CHECK(2, 3, 61)
 TextAutoGenerateText::TextAutoGenerateTextToolPlugin::TextToolRisk OpenUrlToolPlugin::risk() const
 {
     return TextToolRisk::Execute;
 }
-
+#endif
 QString OpenUrlToolPlugin::confirmationDetails(const QList<TextAutoGenerateText::TextAutoGenerateReply::ToolCallArgument> &arguments) const
 {
     for (const auto &argument : arguments) {
