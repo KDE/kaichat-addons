@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 18:24+0000\n"
+"POT-Creation-Date: 2026-12-30 19:41+0000\n"
 "PO-Revision-Date: 2026-06-21 11:07+0200\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -18,31 +18,36 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Generator: Lokalize 26.04.2\n"
 
-#: wikipediatoolplugin.cpp:21
+#: wikipediatoolplugin.cpp:22
 msgid "The name of wikipedia title."
 msgstr "Název článku na Wikipedii."
 
-#: wikipediatoolplugin.cpp:32
+#: wikipediatoolplugin.cpp:33
 #, kde-format
 msgid "Ask Wikipedia Page from Title"
 msgstr "Vyhledat stránku na Wikipedii podle názvu"
 
-#: wikipediatoolplugin.cpp:37
+#: wikipediatoolplugin.cpp:38
 #, kde-format
 msgid "Use this tools for getting wikipedia page from title."
 msgstr "Použijte tento nástroj k vyhledání stránky na Wikipedii podle názvu."
 
-#: wikipediatoolplugindialog.cpp:16
+#: wikipediatoolplugindialog.cpp:17
 #, kde-format
 msgid "Configure Wikipedia Tool Plugin"
 msgstr "Nastavení modulu Wikipedia"
 
-#: wikipediatoolpluginjob.cpp:31
+#: wikipediatoolpluginjob.cpp:30
+#, kde-format
+msgid "Impossible to start job."
+msgstr ""
+
+#: wikipediatoolpluginjob.cpp:34
 #, kde-format
 msgid "Get Wikipedia Page."
 msgstr "Otevřít stránku na Wikipedii."
 
-#: wikipediatoolpluginjob.cpp:48
+#: wikipediatoolpluginjob.cpp:50
 #, kde-format
 msgid "No title found"
 msgstr "Článek nebyl nalezen"

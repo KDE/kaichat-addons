@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 18:24+0000\n"
+"POT-Creation-Date: 2026-12-30 19:45+0000\n"
 "PO-Revision-Date: 2026-02-25 14:02+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -17,60 +17,77 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 25.04.0\n"
 
-#: weathertoolplugin.cpp:21
+#: weathertoolplugin.cpp:22
 msgid "The name of the city"
 msgstr "Kaupungin nimi"
 
-#: weathertoolplugin.cpp:27
+#: weathertoolplugin.cpp:28
 msgid "The information that we need"
 msgstr "Tarvittava tieto"
 
-#: weathertoolplugin.cpp:47
+#: weathertoolplugin.cpp:48
 #, kde-format
 msgid "Ask Weather Report"
 msgstr "Pyydä säätiedotusta"
 
-#: weathertoolplugin.cpp:52
+#: weathertoolplugin.cpp:53
 #, kde-format
 msgid "Use this tool to get the current weather for a city"
 msgstr "Tällä työkalulla saa kaupungin nykyisen sään"
 
-#: weathertoolplugindialog.cpp:16
+#: weathertoolplugindialog.cpp:17
 #, kde-format
 msgid "Configure Weather Tool Plugin"
 msgstr "Säätyökaluliitännäisen asetukset"
 
-#: weathertoolpluginjob.cpp:29
+#: weathertoolpluginjob.cpp:28
+#, kde-format
+msgid "Impossible to start job."
+msgstr ""
+
+#: weathertoolpluginjob.cpp:31
 #, kde-format
 msgid "Get Current Weather."
 msgstr "Katso tämänhetkinen sää."
 
-#: weathertoolpluginjob.cpp:49
+#: weathertoolpluginjob.cpp:50
 #, kde-format
 msgid "No city found."
 msgstr "Kaupunkia ei löytynyt."
 
-#: weathertoolpluginjob.cpp:99
+#: weathertoolpluginjob.cpp:59 weathertoolpluginjob.cpp:67
+#, fuzzy, kde-format
+#| msgid "No city found."
+msgid "No location found."
+msgstr "Kaupunkia ei löytynyt."
+
+#: weathertoolpluginjob.cpp:85
+#, fuzzy, kde-format
+#| msgid "No city found."
+msgid "No weather forecast found."
+msgstr "Kaupunkia ei löytynyt."
+
+#: weathertoolpluginjob.cpp:96
 #, kde-format
 msgid "The weather is %1"
 msgstr "Sää on %1"
 
-#: weathertoolpluginjob.cpp:102
+#: weathertoolpluginjob.cpp:99
 #, kde-format
 msgid "The temperature will be between %1°C and %2°C."
 msgstr "Lämpötila on välillä %1–%2 °C."
 
-#: weathertoolpluginjob.cpp:105
+#: weathertoolpluginjob.cpp:102
 #, kde-format
 msgid "The humidity is %1"
 msgstr "Kosteus on %1"
 
-#: weathertoolpluginjob.cpp:108
+#: weathertoolpluginjob.cpp:105
 #, kde-format
 msgid "The pressure is %1"
 msgstr "Ilmanpaine on %1"
 
-#: weathertoolpluginjob.cpp:111
+#: weathertoolpluginjob.cpp:108
 #, kde-format
 msgid "The uv index is %1"
 msgstr "UV-taso on %1"

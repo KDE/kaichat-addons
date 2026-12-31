@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 18:24+0000\n"
+"POT-Creation-Date: 2026-12-30 19:45+0000\n"
 "PO-Revision-Date: 2026-11-08 23:08+0100\n"
 "Last-Translator: Daniel Dybing <daniel.dybing@gmail.com>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -20,60 +20,77 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 "X-Text-Markup: kde4\n"
 
-#: weathertoolplugin.cpp:21
+#: weathertoolplugin.cpp:22
 msgid "The name of the city"
 msgstr "Navnet på stedet"
 
-#: weathertoolplugin.cpp:27
+#: weathertoolplugin.cpp:28
 msgid "The information that we need"
 msgstr "Informasjonen vi trenger"
 
-#: weathertoolplugin.cpp:47
+#: weathertoolplugin.cpp:48
 #, kde-format
 msgid "Ask Weather Report"
 msgstr "Spør værmeldinga"
 
-#: weathertoolplugin.cpp:52
+#: weathertoolplugin.cpp:53
 #, kde-format
 msgid "Use this tool to get the current weather for a city"
 msgstr "Bruk dette verktøyet for å hente en værmelding for et sted"
 
-#: weathertoolplugindialog.cpp:16
+#: weathertoolplugindialog.cpp:17
 #, kde-format
 msgid "Configure Weather Tool Plugin"
 msgstr "Sett opp programtillegg for værmelding"
 
-#: weathertoolpluginjob.cpp:29
+#: weathertoolpluginjob.cpp:28
+#, kde-format
+msgid "Impossible to start job."
+msgstr ""
+
+#: weathertoolpluginjob.cpp:31
 #, kde-format
 msgid "Get Current Weather."
 msgstr "Hent værmelding."
 
-#: weathertoolpluginjob.cpp:49
+#: weathertoolpluginjob.cpp:50
 #, kde-format
 msgid "No city found."
 msgstr "Fant ingen steder."
 
-#: weathertoolpluginjob.cpp:99
+#: weathertoolpluginjob.cpp:59 weathertoolpluginjob.cpp:67
+#, fuzzy, kde-format
+#| msgid "No city found."
+msgid "No location found."
+msgstr "Fant ingen steder."
+
+#: weathertoolpluginjob.cpp:85
+#, fuzzy, kde-format
+#| msgid "No city found."
+msgid "No weather forecast found."
+msgstr "Fant ingen steder."
+
+#: weathertoolpluginjob.cpp:96
 #, kde-format
 msgid "The weather is %1"
 msgstr "Været er %1"
 
-#: weathertoolpluginjob.cpp:102
+#: weathertoolpluginjob.cpp:99
 #, kde-format
 msgid "The temperature will be between %1°C and %2°C."
 msgstr "Temperaturen vil være mellom %1 °C og %2 °C."
 
-#: weathertoolpluginjob.cpp:105
+#: weathertoolpluginjob.cpp:102
 #, kde-format
 msgid "The humidity is %1"
 msgstr "Luftfuktigheten er %1"
 
-#: weathertoolpluginjob.cpp:108
+#: weathertoolpluginjob.cpp:105
 #, kde-format
 msgid "The pressure is %1"
 msgstr "Lufttrykket er %1"
 
-#: weathertoolpluginjob.cpp:111
+#: weathertoolpluginjob.cpp:108
 #, kde-format
 msgid "The uv index is %1"
 msgstr "UV-indeksen er %1"

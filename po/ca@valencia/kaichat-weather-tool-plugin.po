@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 18:24+0000\n"
+"POT-Creation-Date: 2026-12-30 19:45+0000\n"
 "PO-Revision-Date: 2026-01-16 12:15+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -19,60 +19,77 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 25.04.0\n"
 
-#: weathertoolplugin.cpp:21
+#: weathertoolplugin.cpp:22
 msgid "The name of the city"
 msgstr "El nom de la ciutat"
 
-#: weathertoolplugin.cpp:27
+#: weathertoolplugin.cpp:28
 msgid "The information that we need"
 msgstr "La informació que ens cal"
 
-#: weathertoolplugin.cpp:47
+#: weathertoolplugin.cpp:48
 #, kde-format
 msgid "Ask Weather Report"
 msgstr "Demana un informe meteorològic"
 
-#: weathertoolplugin.cpp:52
+#: weathertoolplugin.cpp:53
 #, kde-format
 msgid "Use this tool to get the current weather for a city"
 msgstr "Utilitzeu esta eina per a obtindre la meteorologia actual d'una ciutat"
 
-#: weathertoolplugindialog.cpp:16
+#: weathertoolplugindialog.cpp:17
 #, kde-format
 msgid "Configure Weather Tool Plugin"
 msgstr "Configura el connector de l'eina de meteorologia"
 
-#: weathertoolpluginjob.cpp:29
+#: weathertoolpluginjob.cpp:28
+#, kde-format
+msgid "Impossible to start job."
+msgstr ""
+
+#: weathertoolpluginjob.cpp:31
 #, kde-format
 msgid "Get Current Weather."
 msgstr "Obtín la meteorologia actual."
 
-#: weathertoolpluginjob.cpp:49
+#: weathertoolpluginjob.cpp:50
 #, kde-format
 msgid "No city found."
 msgstr "No s'ha trobat cap ciutat."
 
-#: weathertoolpluginjob.cpp:99
+#: weathertoolpluginjob.cpp:59 weathertoolpluginjob.cpp:67
+#, fuzzy, kde-format
+#| msgid "No city found."
+msgid "No location found."
+msgstr "No s'ha trobat cap ciutat."
+
+#: weathertoolpluginjob.cpp:85
+#, fuzzy, kde-format
+#| msgid "No city found."
+msgid "No weather forecast found."
+msgstr "No s'ha trobat cap ciutat."
+
+#: weathertoolpluginjob.cpp:96
 #, kde-format
 msgid "The weather is %1"
 msgstr "La meteorologia és %1"
 
-#: weathertoolpluginjob.cpp:102
+#: weathertoolpluginjob.cpp:99
 #, kde-format
 msgid "The temperature will be between %1°C and %2°C."
 msgstr "La temperatura estarà entre %1°C i %2°C."
 
-#: weathertoolpluginjob.cpp:105
+#: weathertoolpluginjob.cpp:102
 #, kde-format
 msgid "The humidity is %1"
 msgstr "La humitat és %1"
 
-#: weathertoolpluginjob.cpp:108
+#: weathertoolpluginjob.cpp:105
 #, kde-format
 msgid "The pressure is %1"
 msgstr "La pressió és %1"
 
-#: weathertoolpluginjob.cpp:111
+#: weathertoolpluginjob.cpp:108
 #, kde-format
 msgid "The uv index is %1"
 msgstr "L'índex UV és %1"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 20:08+0000\n"
+"POT-Creation-Date: 2026-12-30 19:41+0000\n"
 "PO-Revision-Date: 2026-12-17 17:44+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -37,7 +37,7 @@ msgstr ""
 "Gebruik dit hulpmiddel om een ​​URL of een bestand te openen met de "
 "standaardtoepassing."
 
-#: openurltoolplugindialog.cpp:16
+#: openurltoolplugindialog.cpp:17
 #, kde-format
 msgid "Configure Open URL Tool Plugin"
 msgstr "Hulpmiddelplug-in voor openen van URL configureren"

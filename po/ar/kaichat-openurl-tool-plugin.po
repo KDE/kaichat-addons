@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 20:08+0000\n"
+"POT-Creation-Date: 2026-12-30 19:41+0000\n"
 "PO-Revision-Date: 2026-12-19 08:35+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -35,7 +35,7 @@ msgstr "افتح ملفًّا او عنوانًا"
 msgid "Use this tool to open a URL or a file with the default application."
 msgstr "استخدم هذه الأداة لفتح عنوان URL أو ملف بالتطبيق المبدئي."
 
-#: openurltoolplugindialog.cpp:16
+#: openurltoolplugindialog.cpp:17
 #, kde-format
 msgid "Configure Open URL Tool Plugin"
 msgstr "اضبط ملحق أداة فتح عنوان URL"

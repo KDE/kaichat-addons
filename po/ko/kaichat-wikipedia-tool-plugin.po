@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 18:24+0000\n"
+"POT-Creation-Date: 2026-12-30 19:41+0000\n"
 "PO-Revision-Date: 2026-10-03 23:10+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -17,31 +17,36 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 25.12.3\n"
 
-#: wikipediatoolplugin.cpp:21
+#: wikipediatoolplugin.cpp:22
 msgid "The name of wikipedia title."
 msgstr "위키백과 제목의 이름입니다."
 
-#: wikipediatoolplugin.cpp:32
+#: wikipediatoolplugin.cpp:33
 #, kde-format
 msgid "Ask Wikipedia Page from Title"
 msgstr "제목에서 위키백과 페이지 가져오기"
 
-#: wikipediatoolplugin.cpp:37
+#: wikipediatoolplugin.cpp:38
 #, kde-format
 msgid "Use this tools for getting wikipedia page from title."
 msgstr "이 도구를 사용하여 제목에서 위키백과 페이지를 가져올 수 있습니다."
 
-#: wikipediatoolplugindialog.cpp:16
+#: wikipediatoolplugindialog.cpp:17
 #, kde-format
 msgid "Configure Wikipedia Tool Plugin"
 msgstr "위키백과 도구 플러그인 설정"
 
-#: wikipediatoolpluginjob.cpp:31
+#: wikipediatoolpluginjob.cpp:30
+#, kde-format
+msgid "Impossible to start job."
+msgstr ""
+
+#: wikipediatoolpluginjob.cpp:34
 #, kde-format
 msgid "Get Wikipedia Page."
 msgstr "위키백과 페이지를 가져옵니다."
 
-#: wikipediatoolpluginjob.cpp:48
+#: wikipediatoolpluginjob.cpp:50
 #, kde-format
 msgid "No title found"
 msgstr "제목을 찾을 수 없음"
