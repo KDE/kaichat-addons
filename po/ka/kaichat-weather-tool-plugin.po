@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 19:45+0000\n"
-"PO-Revision-Date: 2026-01-16 05:19+0100\n"
+"PO-Revision-Date: 2026-12-31 05:48+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: weathertoolplugin.cpp:22
 msgid "The name of the city"
@@ -44,7 +44,7 @@ msgstr "ამინდის ხელსაწყოს დამატებ�
 #: weathertoolpluginjob.cpp:28
 #, kde-format
 msgid "Impossible to start job."
-msgstr ""
+msgstr "დავალების გაშვება შეუძლებელია."
 
 #: weathertoolpluginjob.cpp:31
 #, kde-format
@@ -57,16 +57,14 @@ msgid "No city found."
 msgstr "ქალაქი ვერ ვიპოვე."
 
 #: weathertoolpluginjob.cpp:59 weathertoolpluginjob.cpp:67
-#, fuzzy, kde-format
-#| msgid "No city found."
+#, kde-format
 msgid "No location found."
-msgstr "ქალაქი ვერ ვიპოვე."
+msgstr "მდებარეობა ვერ მოიძებნა."
 
 #: weathertoolpluginjob.cpp:85
-#, fuzzy, kde-format
-#| msgid "No city found."
+#, kde-format
 msgid "No weather forecast found."
-msgstr "ქალაქი ვერ ვიპოვე."
+msgstr "ამინდის პროგნოზი ვერ მოიძებნა."
 
 #: weathertoolpluginjob.cpp:96
 #, kde-format

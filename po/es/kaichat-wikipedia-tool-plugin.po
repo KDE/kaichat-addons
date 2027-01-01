@@ -1,15 +1,15 @@
 # Spanish translations for kaichat-wikipedia-tool-plugin.po package.
-# Copyright (C) 2025 This file is copyright:
+# Copyright (C) 2025-2026 This file is copyright:
 # This file is distributed under the same license as the kaichat-addons package.
 # Automatically generated, 2025.
 #
-# SPDX-FileCopyrightText: 2025 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2025-2026 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-wikipedia-tool-plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 19:41+0000\n"
-"PO-Revision-Date: 2025-11-21 19:26+0100\n"
+"PO-Revision-Date: 2026-12-31 21:14+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: wikipediatoolplugin.cpp:22
 msgid "The name of wikipedia title."
@@ -43,7 +43,7 @@ msgstr "Configurar el complemento de la herramienta de la Wikipedia"
 #: wikipediatoolpluginjob.cpp:30
 #, kde-format
 msgid "Impossible to start job."
-msgstr ""
+msgstr "No se ha podido iniciar el trabajo."
 
 #: wikipediatoolpluginjob.cpp:34
 #, kde-format

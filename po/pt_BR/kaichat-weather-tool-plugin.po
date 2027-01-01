@@ -1,14 +1,14 @@
 # Copyright (C) 2025 This file is copyright:
 # This file is distributed under the same license as the kaichat-addons package.
 #
-# SPDX-FileCopyrightText: 2025, 2026 Marcus Gama <marcus.gama@kde.org>
+# SPDX-FileCopyrightText: 2025-2026 Marcus Gama <marcus.gama@kde.org>
 # SPDX-FileCopyrightText: 2025 Guilherme Marçal Silva <guimarcalsilva@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 19:45+0000\n"
-"PO-Revision-Date: 2026-01-16 07:30-0300\n"
+"PO-Revision-Date: 2026-12-31 06:39-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: weathertoolplugin.cpp:22
 msgid "The name of the city"
@@ -45,7 +45,7 @@ msgstr "Configurar o plugin da ferramenta de previsão do tempo"
 #: weathertoolpluginjob.cpp:28
 #, kde-format
 msgid "Impossible to start job."
-msgstr ""
+msgstr "Não foi possível iniciar o trabalho."
 
 #: weathertoolpluginjob.cpp:31
 #, kde-format
@@ -58,16 +58,14 @@ msgid "No city found."
 msgstr "Nenhum cidade encontrada."
 
 #: weathertoolpluginjob.cpp:59 weathertoolpluginjob.cpp:67
-#, fuzzy, kde-format
-#| msgid "No city found."
+#, kde-format
 msgid "No location found."
-msgstr "Nenhum cidade encontrada."
+msgstr "Nenhuma localização encontrada."
 
 #: weathertoolpluginjob.cpp:85
-#, fuzzy, kde-format
-#| msgid "No city found."
+#, kde-format
 msgid "No weather forecast found."
-msgstr "Nenhum cidade encontrada."
+msgstr "Nenhuma previsão meteorológica encontrada."
 
 #: weathertoolpluginjob.cpp:96
 #, kde-format

@@ -1,13 +1,13 @@
 # Copyright (C) 2025 This file is copyright:
 # This file is distributed under the same license as the kaichat-addons package.
 #
-# SPDX-FileCopyrightText: 2025 Marcus Gama <marcus.gama@kde.org>
+# SPDX-FileCopyrightText: 2025-2026 Marcus Gama <marcus.gama@kde.org>
 msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 19:41+0000\n"
-"PO-Revision-Date: 2025-11-21 09:28-0300\n"
+"PO-Revision-Date: 2026-12-31 06:39-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: wikipediatoolplugin.cpp:22
 msgid "The name of wikipedia title."
@@ -40,7 +40,7 @@ msgstr "Configurar plugin da ferramenta da Wikipedia"
 #: wikipediatoolpluginjob.cpp:30
 #, kde-format
 msgid "Impossible to start job."
-msgstr ""
+msgstr "Não foi possível iniciar o trabalho."
 
 #: wikipediatoolpluginjob.cpp:34
 #, kde-format

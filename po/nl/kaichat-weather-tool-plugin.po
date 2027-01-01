@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 19:45+0000\n"
-"PO-Revision-Date: 2026-12-18 11:14+0100\n"
+"PO-Revision-Date: 2026-12-31 17:01+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -43,7 +43,7 @@ msgstr "Hulpmiddelplug-in voor weer configureren"
 #: weathertoolpluginjob.cpp:28
 #, kde-format
 msgid "Impossible to start job."
-msgstr ""
+msgstr "Taak starten is onmogelijk."
 
 #: weathertoolpluginjob.cpp:31
 #, kde-format
@@ -56,16 +56,14 @@ msgid "No city found."
 msgstr "Geen stad gevonden."
 
 #: weathertoolpluginjob.cpp:59 weathertoolpluginjob.cpp:67
-#, fuzzy, kde-format
-#| msgid "No city found."
+#, kde-format
 msgid "No location found."
-msgstr "Geen stad gevonden."
+msgstr "Geen locatie gevonden."
 
 #: weathertoolpluginjob.cpp:85
-#, fuzzy, kde-format
-#| msgid "No city found."
+#, kde-format
 msgid "No weather forecast found."
-msgstr "Geen stad gevonden."
+msgstr "Geen weersvoorspelling gevonden."
 
 #: weathertoolpluginjob.cpp:96
 #, kde-format
