@@ -51,7 +51,7 @@ void WeatherToolPluginJob::start()
         return;
     }
     KWeatherCore::LocationQuery *locationSource = new KWeatherCore::LocationQuery(this);
-    auto reply = locationSource->query(city);
+    auto reply = locationSource->query(city, 1);
     connect(reply, &KWeatherCore::LocationQueryReply::finished, this, [this, reply, weatherInfo]() {
         reply->deleteLater();
         if (reply->error() != KWeatherCore::LocationQueryReply::NoError) {
@@ -60,7 +60,7 @@ void WeatherToolPluginJob::start()
             return;
         }
 
-        const auto result = reply->result();
+        const auto &result = reply->result();
         if (!result.empty()) {
             getWeatherFromCity(result.front(), weatherInfo);
         } else {
@@ -73,17 +73,16 @@ void WeatherToolPluginJob::getWeatherFromCity(const KWeatherCore::LocationQueryR
 {
     auto weatherForecastSource = new KWeatherCore::WeatherForecastSource(this);
     KWeatherCore::PendingWeatherForecast *reply = weatherForecastSource->requestData(city);
+    reply->setParent(this);
     connect(reply, &KWeatherCore::PendingWeatherForecast::finished, this, [this, reply, weatherInfo]() {
         if (reply->error() != KWeatherCore::Reply::NoError) {
             qCWarning(WEATHER_TOOL_LOG) << "Error during getting weather info:" << reply->errorMessage();
             setResult(reply->errorMessage());
-            reply->deleteLater();
             return;
         }
         const auto result = reply->value();
         if (result.dailyWeatherForecast().empty()) {
             setResult(i18n("No weather forecast found."));
-            reply->deleteLater();
             return;
         }
         const auto dailyWeatherForecast = result.dailyWeatherForecast().front();
@@ -109,7 +108,6 @@ void WeatherToolPluginJob::getWeatherFromCity(const KWeatherCore::LocationQueryR
             break;
         }
         setResult(resultStr);
-        reply->deleteLater();
     });
 }
 
