@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kaichat-wikipedia-tool-plugin\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 19:41+0000\n"
-"PO-Revision-Date: 2026-10-10 13:21+0200\n"
+"PO-Revision-Date: 2026-12-31 07:52+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -40,7 +40,7 @@ msgstr "Настройка модуля инструмента «Википед�
 #: wikipediatoolpluginjob.cpp:30
 #, kde-format
 msgid "Impossible to start job."
-msgstr ""
+msgstr "Не удалось запустить задание."
 
 #: wikipediatoolpluginjob.cpp:34
 #, kde-format

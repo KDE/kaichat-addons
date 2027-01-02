@@ -1,14 +1,14 @@
 # Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the kaichat-addons package.
 # SPDX-FileCopyrightText: 2026 Vít Pelčák <vit@pelcak.org>
-# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
+# SPDX-FileCopyrightText: 2026-2027 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 19:41+0000\n"
-"PO-Revision-Date: 2026-06-21 11:07+0200\n"
+"PO-Revision-Date: 2027-01-01 15:49+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.04.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: wikipediatoolplugin.cpp:22
 msgid "The name of wikipedia title."
@@ -40,7 +40,7 @@ msgstr "Nastavení modulu Wikipedia"
 #: wikipediatoolpluginjob.cpp:30
 #, kde-format
 msgid "Impossible to start job."
-msgstr ""
+msgstr "Úlohu nelze spustit."
 
 #: wikipediatoolpluginjob.cpp:34
 #, kde-format

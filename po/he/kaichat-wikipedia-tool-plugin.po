@@ -1,22 +1,22 @@
 # Copyright (C) 2025 This file is copyright:
 # This file is distributed under the same license as the kaichat-addons package.
 #
-# SPDX-FileCopyrightText: 2025 Yaron Shahrabani <sh.yaron@gmail.com>
+# SPDX-FileCopyrightText: 2025-2026 Yaron Shahrabani <sh.yaron@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kaichat-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 19:41+0000\n"
-"PO-Revision-Date: 2025-11-21 12:54+0200\n"
+"PO-Revision-Date: 2027-01-01 10:47+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 25.08.3\n"
 
 #: wikipediatoolplugin.cpp:22
 msgid "The name of wikipedia title."
@@ -40,7 +40,7 @@ msgstr "הגדרת כלי תוסף ויקיפדיה"
 #: wikipediatoolpluginjob.cpp:30
 #, kde-format
 msgid "Impossible to start job."
-msgstr ""
+msgstr "לא ניתן להתחיל משימה."
 
 #: wikipediatoolpluginjob.cpp:34
 #, kde-format
